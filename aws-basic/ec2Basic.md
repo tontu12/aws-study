@@ -1,8 +1,15 @@
-EC2とは
+Amazon EC2（Elastic Compute Cloud）
 Amazon EC2（Elastic Compute Cloud）は、コンピューティング・キャパシティを提供する AWS を代表するアンマネージド型のサービス
 AWSのクラウド上に仮想サーバー（インスタンス）を数分で立ち上げ、必要な分だけ利用できるサービス
 ここでいうコンピューティング・キャパシティとは、インスタンスと呼ばれる仮想サーバーのことを意味します。
 Amazon EC2 インスタンスが物理的に設置される場所は特定のアベイラビリティゾーン
+
+Amazon VPC（Virtual Private Cloud）
+Amazon S3（Simple Storage Service）
+
+AWS IAM（Identity and Access Management）
+
+Well-Architected Framework を構成する6つの設計原則
 
 AWS AZ（アベイラビリティーゾーン）
 AWSリージョン内にある1つ以上の独立したデータセンター群
