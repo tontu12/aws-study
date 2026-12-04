@@ -8,6 +8,7 @@ Amazon VPC（Virtual Private Cloud）
 Amazon S3（Simple Storage Service）
 
 AWS IAM（Identity and Access Management）
+AWS 操作を実施するための認証・認可の仕組みを提供するマネージド型のサービス
 
 Well-Architected Framework を構成する6つの設計原則
 
