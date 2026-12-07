@@ -48,4 +48,15 @@ AWS DMS（Database Migration Service）
 AWS KMS（Key Management Service）
 保管データを暗号化するために暗号キーの作成・管理・運用を簡単に実施できるマネージド型の暗号化サービス
 
+AWS Managed Services (AMS)
+AWS インフラストラクチャを継続的に管理するエンタープライズサービス
+
+AWS Elastic Beanstalk
+Web アプリケーションの構成配置・デプロイ・管理を自動化するマネージド型のサービス
+
+AWS CloudFormation
+システム開発者や管理者に向けた機能を提供するものであり、AWS リソースを使用したインフラ構成を JSON／YAML のコードとして記述するこによりテンプレート化して、
+プロビジョニングすることができるインフラ環境の自動展開・設定サービス
+
+
 
