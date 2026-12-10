@@ -64,3 +64,12 @@ AWS CloudFormation
 AWS IAM（Identity and Access Management）
 主な構成要素として、IAM ユーザー、IAM グループ、IAM ポリシー、IAM ロール
 Amazon EC2 インスタンスの作成に必要な権限を IAM ユーザーに付与することができます。
+
+Amazon EBS（Elastic Block Store）
+Amazon EC2 インスタンスのオペレーティング・システムやデータの保存の用途等で利用される領域
+
+Amazon VPC
+AWS クラウドの仮想ネットワーク空間（論理的に分離されたプライベートなネットワーク構成の領域）を提供するサービス
+
+エッジロケーション
+AWSのアベイラビリティゾーンを構成するデータセンターとは別に用意されている高速・広帯域なネットワークロケーションのこと
