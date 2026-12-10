@@ -61,3 +61,6 @@ AWS CloudFormation
 アベイラビリティゾーン（AZ）
 クラウドの1つのリージョン内で、電源・冷却・ネットワークなどを独立させた1つ以上のデータセンター群のこと
 
+AWS IAM（Identity and Access Management）
+主な構成要素として、IAM ユーザー、IAM グループ、IAM ポリシー、IAM ロール
+Amazon EC2 インスタンスの作成に必要な権限を IAM ユーザーに付与することができます。
